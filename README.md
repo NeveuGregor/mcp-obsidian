@@ -1,5 +1,7 @@
 # mcp-obsidian
 
+*🇬🇧 English · [🇫🇷 Français](README.fr.md)*
+
 A **filesystem-based** [MCP](https://modelcontextprotocol.io) server for an
 [Obsidian](https://obsidian.md) vault. It reads and writes your vault's
 Markdown files **directly on disk** — no Obsidian plugin, no Local REST API, no
