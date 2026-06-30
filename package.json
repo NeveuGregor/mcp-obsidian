@@ -1,0 +1,22 @@
+{
+  "name": "mcp-obsidian",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Filesystem-based MCP server for an Obsidian vault (no REST plugin required)",
+  "author": "Neveu Grégor <contact.neveugregor@proton.me>",
+  "license": "CECILL-B",
+  "repository": "github:NeveuGregor/mcp-obsidian",
+  "main": "dist/index.js",
+  "bin": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
