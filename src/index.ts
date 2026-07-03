@@ -31,8 +31,11 @@ const DEFAULT_CONTEXT_CHARS = 200;
 const DEFAULT_MAX_RESULTS = 20;
 
 function safeJoin(base: string, userPath: string): string {
-  const resolved = path.resolve(base, userPath);
-  if (!resolved.startsWith(path.resolve(base))) {
+  const baseResolved = path.resolve(base);
+  const resolved = path.resolve(baseResolved, userPath);
+  // Comparaison avec separateur final : un `startsWith(baseResolved)` nu laisserait
+  // passer un repertoire frere partageant le meme prefixe (ex. baseResolved + "-evil").
+  if (resolved !== baseResolved && !resolved.startsWith(baseResolved + path.sep)) {
     throw new Error("Chemin invalide : traversée de répertoire interdite");
   }
   return resolved;
