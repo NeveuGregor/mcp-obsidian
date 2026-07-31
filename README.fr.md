@@ -29,6 +29,14 @@ headless, en CI, ou sur un dossier synchronisé.
 Tous les chemins sont **relatifs à la racine du vault** (ex.
 `wiki/cyber/sql-injection.md`).
 
+### Périmètre
+
+Ce serveur est du **transport, rien de plus**. Il n'a aucune notion d'affirmation,
+aucune détection de conflit, aucune politique de fusion — `obsidian_write` écrase,
+le dernier qui écrit gagne. La gestion des contradictions, les conventions de notes
+et l'étape de relecture humaine vivent une couche au-dessus, dans
+[claude-obsidian-system](https://github.com/NeveuGregor/claude-obsidian-system).
+
 ## Installation
 
 ```bash

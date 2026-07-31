@@ -28,6 +28,14 @@ synced folder.
 
 All paths are **relative to the vault root** (e.g. `wiki/cyber/sql-injection.md`).
 
+### Scope
+
+This server is **transport only**. It has no notion of a "claim", no conflict
+detection and no merge policy — `obsidian_write` is a plain overwrite, last write
+wins. Contradiction handling, note conventions and the human-in-the-loop review
+step live one layer up, in
+[claude-obsidian-system](https://github.com/NeveuGregor/claude-obsidian-system).
+
 ## Install
 
 ```bash
